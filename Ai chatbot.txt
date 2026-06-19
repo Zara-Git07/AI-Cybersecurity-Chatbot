@@ -1,0 +1,69 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RvuazFwryZwz",
+        "outputId": "b75cac97-8cab-4cbd-f14d-9e5ab64d962c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "AI Cybersecurity Chatbot\n",
+            "Type 'exit' to quit\n"
+          ]
+        }
+      ],
+      "source": [
+        "responses = {\n",
+        "    \"phishing\": \"Phishing is a cyberattack that tricks users into revealing sensitive information.\",\n",
+        "    \"ransomware\": \"Ransomware is malware that encrypts files and demands payment for decryption.\",\n",
+        "    \"password\": \"Use long, unique passwords with a mix of letters, numbers, and symbols.\",\n",
+        "    \"mfa\": \"Multi-Factor Authentication adds an extra layer of security beyond passwords.\",\n",
+        "    \"sql injection\": \"SQL Injection is a technique that exploits insecure database queries.\"\n",
+        "}\n",
+        "\n",
+        "print(\"AI Cybersecurity Chatbot\")\n",
+        "print(\"Type 'exit' to quit\")\n",
+        "\n",
+        "while True:\n",
+        "    user_input = input(\"\\nAsk a cybersecurity question: \").lower()\n",
+        "\n",
+        "    if user_input == \"exit\":\n",
+        "        print(\"Goodbye!\")\n",
+        "        break\n",
+        "\n",
+        "    found = False\n",
+        "\n",
+        "    for key in responses:\n",
+        "        if key in user_input:\n",
+        "            print(\"\\nBot:\", responses[key])\n",
+        "            found = True\n",
+        "            break\n",
+        "\n",
+        "    if not found:\n",
+        "        print(\"\\nBot: I don't know that yet. Try asking about phishing, ransomware, passwords, MFA, or SQL injection.\")"
+      ]
+    }
+  ]
+}
